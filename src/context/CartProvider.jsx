@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { Children, useEffect, useState } from "react";
 import { CartContext } from "./CartContext.js";
 
 // 장바구니를 기억하고, 감싼 컴포넌트(children) 모두에 나눠 줍니다 — DAY 35까지 App이 하던 일
@@ -22,7 +22,7 @@ function CartProvider({ children }) {
   }
 
   return (
-    <CartContext TODO 2={{ cart, addToCart, removeFromCart, clearCart }}>{TODO 3}</CartContext>
+    <CartContext value={{ cart, addToCart, removeFromCart, clearCart }}>{Children}</CartContext>
   );
 }
 
