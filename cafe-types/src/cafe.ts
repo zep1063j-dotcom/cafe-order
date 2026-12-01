@@ -9,7 +9,7 @@ interface MenuItem {
   name: string;
   price: number;
   category: Category;
-  desc ?: string;
+  desc?: string;
 }
 
 const cart: MenuItem[] = [
